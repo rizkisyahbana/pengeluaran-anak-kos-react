@@ -17,5 +17,5 @@ Aplikasi web pencatatan pengeluaran harian anak kos dengan alur React -> Express
 - Jalankan aplikasi: npm run dev (http://localhost:5173)
 
 ## Tangkapan Layar
-![Halaman Utama](./screenshots/01-halaman-utama.png)
-![Hasil Perubahan Data](./screenshots/02-hasil-perubahan.png)
+![Halaman Utama](01-halaman-utama.png)
+![Hasil Perubahan Data](02-hasil-perubahan.png)
